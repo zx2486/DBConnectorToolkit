@@ -20,6 +20,7 @@ export default [
     languageOptions: { sourceType: "commonjs", parser: parserTs },
     settings: {
       "import/resolver": {
+        typescript: true,
         node: {
           extensions: [".js", ".jsx", ".ts", ".tsx"]
         }
